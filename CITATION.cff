@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+message: "Please cite this version of the software and acknowledge the original data deposits."
+type: software
+title: "Outcome verification for risk differences in colorectal surgery cohorts"
+version: "1.0.0"
+license: "MIT"
+abstract: "R code for comparing 11 record verification strategies in two fixed cohorts and examining missing grades and discordant outcomes under hypothetical assignments. The main error comparison was selected after examining both cohorts. The workbooks are obtained separately."
+keywords:
+  - outcome verification
+  - risk difference
+  - simulation
+  - partial identification
+  - two-phase sampling
+  - colorectal surgery
+repository-code: 'https://github.com/xudongCMU/outcome-verification-rd'
+authors:
+  - family-names: 'Xu'
+    given-names: 'Dong'
+    affiliation: 'Second Department of General Surgery, The Fourth Affiliated Hospital of China Medical University'
+  - family-names: 'Xu'
+    given-names: 'Hongyan'
+    affiliation: 'Fourth Department of General Surgery, The Fourth Affiliated Hospital of China Medical University'
+  - family-names: 'Jin'
+    given-names: 'Junzhe'
+    affiliation: 'Second Department of General Surgery, The Fourth Affiliated Hospital of China Medical University'
+  - family-names: 'Jiang'
+    given-names: 'Honglei'
+    affiliation: 'Second Department of General Surgery, The Fourth Affiliated Hospital of China Medical University'
+  - family-names: 'Wu'
+    given-names: 'Jialiang'
+    affiliation: 'Second Department of General Surgery, The Fourth Affiliated Hospital of China Medical University'
+  - family-names: 'Li'
+    given-names: 'Xin'
+    affiliation: 'Second Department of General Surgery, The Fourth Affiliated Hospital of China Medical University'

@@ -1,0 +1,15 @@
+# Keep the distribution separate from all study outputs.
+/*
+!/.gitattributes
+!/.gitignore
+!/CITATION.cff
+!/DATA.md
+!/DECISIONS.md
+!/ENVIRONMENT.md
+!/LICENSE
+!/README.md
+!/REFERENCE.csv
+!/RESULTS_MAP.csv
+!/SHA256SUMS
+!/reproduce.R
+!/verify.R
